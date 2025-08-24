@@ -12,12 +12,12 @@ export default function ArViewCard() {
       </CardHeader>
       <CardContent className="p-0 relative">
         <Image
-          src="https://placehold.co/800x450.png"
-          alt="AR view of CivicPet in the city"
+          src="/robot_in_lake.png"
+          alt="AR view of CivicPet in a lake"
           width={800}
           height={450}
           className="w-full h-auto object-cover"
-          data-ai-hint="cute robot city"
+          data-ai-hint="cute robot lake"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
         
