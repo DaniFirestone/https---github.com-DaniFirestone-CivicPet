@@ -1,0 +1,7 @@
+import LocationMap from '@/components/LocationMap';
+
+export default function MapPage() {
+  return (
+    <LocationMap />
+  );
+}
