@@ -1,12 +1,13 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { cn } from '@/lib/utils';
-import { Heart, Smile, Zap, Shield } from "lucide-react";
+import { Heart, Smile, Zap, Shield, Users } from "lucide-react";
 
 const themedStats = [
   { name: "Health", value: 85, icon: Heart, colorClass: "[&>div]:bg-chart-1" },
   { name: "Happiness", value: 92, icon: Smile, colorClass: "[&>div]:bg-chart-4" },
   { name: "Energy", value: 78, icon: Zap, colorClass: "[&>div]:bg-chart-2" },
+  { name: "Community", value: 60, icon: Users, colorClass: "[&>div]:bg-chart-5" },
   { name: "Integrity", value: 95, icon: Shield, colorClass: "[&>div]:bg-primary" },
 ];
 

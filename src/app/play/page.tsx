@@ -6,7 +6,7 @@ export default function PlayPage() {
       <Card>
         <CardHeader>
           <CardTitle>Improve the Pet!</CardTitle>
-          <CardDescription>Solve the puzzle to boost the CivicPet's stats.</CardDescription>
+          <CardDescription>Solve the puzzle to boost the CivicPet's stats. Play with a friend for a bigger reward!</CardDescription>
         </CardHeader>
         <CardContent>
           <PatternGame />

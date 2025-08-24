@@ -1,12 +1,18 @@
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { Newspaper, Wrench, Heart } from 'lucide-react';
+import { Newspaper, Wrench, Heart, Users, MessageSquare } from 'lucide-react';
 
 const activities = [
+    {
+    icon: Users,
+    title: "New Connection Formed!",
+    description: "Two users just high-fived the pet together.",
+    time: "30s ago",
+  },
   {
-    icon: Newspaper,
+    icon: MessageSquare,
     title: "New Message Displayed",
-    description: "'Welcome to our city!' from a friendly visitor.",
+    description: "'What a fun way to meet people!' from a local.",
     time: "2m ago",
   },
   {
@@ -20,12 +26,6 @@ const activities = [
     title: "Happiness Boost!",
     description: "CivicPet's happiness increased from community interaction.",
     time: "3h ago",
-  },
-  {
-    icon: Wrench,
-    title: "Software Update v1.2",
-    description: "New puzzle logic and performance improvements.",
-    time: "1d ago",
   },
 ];
 
